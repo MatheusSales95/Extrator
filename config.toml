@@ -1,0 +1,9 @@
+# Pasta que contém os jogos. Cada subpasta dela é tratada como um jogo.
+# (Se não houver subpastas, a própria pasta é tratada como um único jogo.)
+# Use aspas simples, por causa das barras do Windows.
+origem = 'E:\jogos\jogos'
+
+# Pasta de saída. Dentro dela, cada jogo ganha uma subpasta com o nome dele.
+saida = 'E:\Nova pasta\output'
+
+# python extrator.py
